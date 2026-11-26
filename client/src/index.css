@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+  /* Мягкий сине-голубой градиент */
+  background: linear-gradient(135deg, #E0F2FE 0%, #F8FAFC 50%, #EFF6FF 100%);
+  background-attachment: fixed; 
+  color: #334155;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  background: transparent;
+}
+
+h1, h2, h3 {
+  color: #0F172A;
+}
+
+button {
+  font-family: 'Manrope', sans-serif;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 600;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+input, select, textarea {
+  font-family: 'Manrope', sans-serif;
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s;
+  width: 100%;
+  background-color: #fff;
+  color: #334155;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #2563EB;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  border: 1px solid #E2E8F0;
+}
+
+th {
+  background-color: #F8FAFC;
+  font-weight: 700;
+  color: #475569;
+  padding: 16px;
+  text-align: left;
+  border-bottom: 2px solid #E2E8F0;
+}
+
+td {
+  padding: 16px;
+  border-bottom: 1px solid #E2E8F0;
+  color: #334155;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}

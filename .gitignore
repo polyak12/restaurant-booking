@@ -1,0 +1,14 @@
+# Зависимости
+node_modules/
+package-lock.json
+
+# Секреты и настройки
+.env
+.env.local
+
+# Системный мусор и кэш
+.DS_Store
+*.log
+build/
+dist/
+.vscode/
