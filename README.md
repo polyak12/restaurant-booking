@@ -21,7 +21,7 @@
 
 1. **Клонируйте репозиторий:**
    ```bash
-   git clone [https://github.com/polyak12/restaurant-booking.git](https://github.com/polyak12/restaurant-booking.git)
+   git clone https://github.com/polyak12/restaurant-booking.git
    cd restaurant-booking
    ```
 
