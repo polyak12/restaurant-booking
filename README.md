@@ -21,5 +21,36 @@
 
 1. **Клонируйте репозиторий:**
    ```bash
-   git clone https://github.com/ВАШ_ЛОГИН/ВАШ_РЕПОЗИТОРИЙ.git
-   cd ВАШ_РЕПОЗИТОРИЙ
+   git clone [https://github.com/polyak12/restaurant-booking.git](https://github.com/polyak12/restaurant-booking.git)
+   cd restaurant-booking
+   ```
+
+2. **Настройте базу данных:**
+   - Создайте базу данных `booking_db` в PostgreSQL.
+   - Выполните SQL-скрипт `db.sql` (лежит в корне проекта), чтобы создать таблицы и тестовые данные.
+
+3. **Настройте переменные окружения:**
+   - В папке `server` создайте файл `.env` на основе файла `.env.example`.
+   - Заполните его своими данными (пароль от PostgreSQL, email и пароль приложения).
+
+4. **Установите зависимости и запустите сервер (Backend):**
+   ```bash
+   cd server
+   npm install
+   npm run dev
+   ```
+
+5. **Установите зависимости и запустите клиент (Frontend):**
+   - Откройте новый терминал.
+   ```bash
+   cd client
+   npm install
+   npm start
+   ```
+
+6. **Откройте приложение в браузере:**
+   Приложение будет доступно по адресу: `http://localhost:3000`
+
+### Данные для входа (тестовый аккаунт администратора)
+- **Email:** `admin@piazza.com`
+- **Пароль:** `admin123`
